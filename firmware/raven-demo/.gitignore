@@ -1,0 +1,7 @@
+/build/
+__pycache__/
+*.pyc
+/*.jsonl
+/*.csv
+!/bootloader-images/*.bin
+!/releases/*/*.bin

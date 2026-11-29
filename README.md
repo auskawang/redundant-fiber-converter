@@ -115,3 +115,7 @@ GUI and CLI operate on the same running simulation. Optical values, traffic and 
 | [`team-docs/`](team-docs/) | Engineering notebook and project presentations |
 
 The `demo` branch contains both the desktop demo and PCB showcase. Embedded development remains under `firmware/`.
+
+## Tested RAVEN hardware demo firmware
+
+See the [RAVEN demo firmware archive](firmware/raven-demo/DEMO.md) for the standalone STM32N6 source, bench commands, failover plots, and known-good NOR images.

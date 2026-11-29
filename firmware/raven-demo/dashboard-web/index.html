@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAVEN Board Diagnostics</title>
+<link rel="stylesheet" href="/dashboard.css">
+<script defer src="/dashboard.js"></script>
+</head>
+<body><main>
+<header><div><h1>RAVEN Board Diagnostics</h1><p id="status" role="status">Connecting to ST-LINK</p></div><span id="mode">SWD</span></header>
+<section class="status-grid" aria-label="Board status">
+  <article><h2>Boot</h2><p id="boot">Waiting for telemetry</p></article>
+  <article><h2>INA alert self-test</h2><p id="alert">Waiting for telemetry</p></article>
+  <article><h2>ADC reference</h2><p id="reference">Waiting for telemetry</p></article>
+</section>
+<section class="panel">
+  <div class="chart-tools">
+    <label>Time window<select id="span"><option value="10">10 seconds</option><option selected value="30">30 seconds</option><option value="60">60 seconds</option><option value="120">120 seconds</option></select></label>
+    <label>Y axis<select id="axis"><option value="auto">Auto zoom</option><option value="zero">Include zero</option></select></label>
+    <button id="pause" aria-pressed="false">Pause plot</button>
+  </div>
+  <div id="rail-grid" class="rail-grid"></div>
+</section>
+<div class="tables">
+  <section class="panel"><h2>Voltage sense</h2><div class="scroll"><table><thead><tr><th>Rail</th><th>Counts</th><th>ADC pin (V)</th><th>Est. rail (V)</th></tr></thead><tbody id="adc"></tbody></table></div></section>
+  <section class="panel"><h2>INA current and power</h2><div class="scroll"><table><thead><tr><th>Rail</th><th>Bus (V)</th><th>Shunt (mV)</th><th>Current (mA)</th><th>Power (mW)</th></tr></thead><tbody id="ina"></tbody></table></div><h2 class="events-title">Events</h2><ul id="events"></ul></section>
+</div>
+</main></body></html>
